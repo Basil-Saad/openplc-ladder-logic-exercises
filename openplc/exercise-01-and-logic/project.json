@@ -29,9 +29,9 @@
     "debugVariables": {
       "pous": {
         "Main": [
-          "Remote_Start",
-          "Local_Start",
-          "Motor_1"
+          "Switch_A",
+          "Switch_B",
+          "Green_Lamp"
         ]
       }
     },

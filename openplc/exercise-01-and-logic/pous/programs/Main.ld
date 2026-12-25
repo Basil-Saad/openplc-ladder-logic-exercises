@@ -1,27 +1,27 @@
 PROGRAM Main
 VAR
-	Remote_Start : bool AT %IX0.2;
-	Local_Start : bool AT %IX0.3;
-	Motor_1 : bool AT %QX0.1;
+	Switch_A : bool AT %IX0.0;
+	Switch_B : bool AT %IX0.1;
+	Green_Lamp : bool AT %QX0.0;
 END_VAR
 
 {
   "name": "Main",
   "rungs": [
     {
-      "id": "rung_Main_9d1eff81-d243-40b5-b3d6-9e32176be337",
+      "id": "rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf",
       "comment": "",
       "defaultBounds": [
         300,
         100
       ],
       "reactFlowViewport": [
-        331,
-        174
+        437,
+        120
       ],
       "nodes": [
         {
-          "id": "left-rail-rung_Ex2_OR_New_e1b3d978-1e27-4057-b30c-06822efed08d",
+          "id": "left-rail-rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf",
           "type": "powerRail",
           "position": {
             "x": 0,
@@ -95,7 +95,7 @@ END_VAR
                 "right": -3
               }
             },
-            "numericId": "6191989",
+            "numericId": "10825038",
             "variant": "left",
             "variable": {
               "name": ""
@@ -108,255 +108,10 @@ END_VAR
           }
         },
         {
-          "id": "PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105",
-          "type": "parallel",
-          "position": {
-            "x": 23,
-            "y": 49
-          },
-          "height": 2,
-          "width": 4,
-          "measured": {
-            "width": 4,
-            "height": 2
-          },
-          "draggable": false,
-          "selectable": false,
-          "data": {
-            "handles": [
-              {
-                "glbPosition": {
-                  "x": 23,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 0,
-                  "y": 1
-                },
-                "id": "input",
-                "position": "left",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "left": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 27,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 0
-                },
-                "id": "input-top",
-                "position": "top",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "top": 1
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 27,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 4,
-                  "y": 1
-                },
-                "id": "output-right",
-                "position": "right",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "right": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 27,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 2
-                },
-                "id": "output-down",
-                "position": "bottom",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "bottom": 1
-                }
-              }
-            ],
-            "inputHandles": [
-              {
-                "glbPosition": {
-                  "x": 23,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 0,
-                  "y": 1
-                },
-                "id": "input",
-                "position": "left",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "left": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 27,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 0
-                },
-                "id": "input-top",
-                "position": "top",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "top": 1
-                }
-              }
-            ],
-            "outputHandles": [
-              {
-                "glbPosition": {
-                  "x": 27,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 4,
-                  "y": 1
-                },
-                "id": "output-right",
-                "position": "right",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "right": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 27,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 2
-                },
-                "id": "output-down",
-                "position": "bottom",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "bottom": 1
-                }
-              }
-            ],
-            "inputConnector": {
-              "glbPosition": {
-                "x": 23,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 0,
-                "y": 1
-              },
-              "id": "input",
-              "position": "left",
-              "type": "target",
-              "isConnectable": false,
-              "style": {
-                "visibility": "hidden",
-                "left": 3
-              }
-            },
-            "outputConnector": {
-              "glbPosition": {
-                "x": 27,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 4,
-                "y": 1
-              },
-              "id": "output-right",
-              "position": "right",
-              "type": "source",
-              "isConnectable": false,
-              "style": {
-                "visibility": "hidden",
-                "right": 3
-              }
-            },
-            "numericId": "7608920",
-            "parallelInputConnector": {
-              "glbPosition": {
-                "x": 27,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 2,
-                "y": 0
-              },
-              "id": "input-top",
-              "position": "top",
-              "type": "target",
-              "isConnectable": false,
-              "style": {
-                "top": 1
-              }
-            },
-            "parallelOutputConnector": {
-              "glbPosition": {
-                "x": 27,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 2,
-                "y": 2
-              },
-              "id": "output-down",
-              "position": "bottom",
-              "type": "source",
-              "isConnectable": false,
-              "style": {
-                "bottom": 1
-              }
-            },
-            "parallelCloseReference": "PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992",
-            "type": "open",
-            "variable": {
-              "name": ""
-            },
-            "executionOrder": 0,
-            "draggable": false,
-            "selectable": false,
-            "deletable": false,
-            "hasDivergence": false
-          }
-        },
-        {
-          "id": "CONTACT_c31854c4-a80c-4b30-9454-58aff1d5b168",
+          "id": "CONTACT_d2c5714f-0a71-46dc-926f-9b0d9901b333",
           "type": "contact",
           "position": {
-            "x": 72,
+            "x": 68,
             "y": 38
           },
           "height": 24,
@@ -371,7 +126,7 @@ END_VAR
             "handles": [
               {
                 "glbPosition": {
-                  "x": 72,
+                  "x": 68,
                   "y": 50
                 },
                 "relPosition": {
@@ -388,7 +143,7 @@ END_VAR
               },
               {
                 "glbPosition": {
-                  "x": 96,
+                  "x": 92,
                   "y": 50
                 },
                 "relPosition": {
@@ -408,7 +163,7 @@ END_VAR
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 72,
+                  "x": 68,
                   "y": 50
                 },
                 "relPosition": {
@@ -427,7 +182,7 @@ END_VAR
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 96,
+                  "x": 92,
                   "y": 50
                 },
                 "relPosition": {
@@ -445,7 +200,7 @@ END_VAR
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 72,
+                "x": 68,
                 "y": 50
               },
               "relPosition": {
@@ -462,7 +217,7 @@ END_VAR
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 96,
+                "x": 92,
                 "y": 50
               },
               "relPosition": {
@@ -477,31 +232,32 @@ END_VAR
                 "right": -3
               }
             },
-            "numericId": "1043709",
+            "numericId": "8394374",
             "variable": {
-              "name": "Remote_Start",
+              "name": "Switch_A",
               "class": "local",
               "type": {
                 "definition": "base-type",
                 "value": "bool"
               },
-              "location": "%IX0.2",
+              "location": "%IX0.0",
               "initialValue": null,
               "documentation": "",
-              "debug": true
+              "debug": false
             },
             "executionOrder": 0,
             "draggable": true,
             "selectable": true,
-            "deletable": true
+            "deletable": true,
+            "hasDivergence": false
           }
         },
         {
-          "id": "CONTACT_b45fa117-4ffb-47e0-85b5-3e05fae51047",
+          "id": "CONTACT_66e4ce91-5d2a-4c99-bfde-9a5edc764e84",
           "type": "contact",
           "position": {
-            "x": 72,
-            "y": 130
+            "x": 182,
+            "y": 38
           },
           "height": 24,
           "width": 24,
@@ -515,8 +271,8 @@ END_VAR
             "handles": [
               {
                 "glbPosition": {
-                  "x": 72,
-                  "y": 142
+                  "x": 182,
+                  "y": 50
                 },
                 "relPosition": {
                   "x": 0,
@@ -532,8 +288,8 @@ END_VAR
               },
               {
                 "glbPosition": {
-                  "x": 96,
-                  "y": 142
+                  "x": 206,
+                  "y": 50
                 },
                 "relPosition": {
                   "x": 24,
@@ -552,8 +308,8 @@ END_VAR
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 72,
-                  "y": 142
+                  "x": 182,
+                  "y": 50
                 },
                 "relPosition": {
                   "x": 0,
@@ -571,8 +327,8 @@ END_VAR
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 96,
-                  "y": 142
+                  "x": 206,
+                  "y": 50
                 },
                 "relPosition": {
                   "x": 24,
@@ -589,8 +345,8 @@ END_VAR
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 72,
-                "y": 142
+                "x": 182,
+                "y": 50
               },
               "relPosition": {
                 "x": 0,
@@ -606,8 +362,8 @@ END_VAR
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 96,
-                "y": 142
+                "x": 206,
+                "y": 50
               },
               "relPosition": {
                 "x": 24,
@@ -621,275 +377,31 @@ END_VAR
                 "right": -3
               }
             },
-            "numericId": "5481944",
+            "numericId": "3168167",
             "variable": {
-              "name": "Local_Start",
+              "name": "Switch_B",
               "class": "local",
               "type": {
                 "definition": "base-type",
                 "value": "bool"
               },
-              "location": "%IX0.3",
+              "location": "%IX0.1",
               "initialValue": null,
               "documentation": "",
-              "debug": true
+              "debug": false
             },
             "executionOrder": 0,
             "draggable": true,
             "selectable": true,
-            "deletable": true
-          }
-        },
-        {
-          "id": "PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992",
-          "type": "parallel",
-          "position": {
-            "x": 141,
-            "y": 49
-          },
-          "height": 2,
-          "width": 4,
-          "measured": {
-            "width": 4,
-            "height": 2
-          },
-          "draggable": false,
-          "selectable": false,
-          "data": {
-            "handles": [
-              {
-                "glbPosition": {
-                  "x": 141,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 0,
-                  "y": 1
-                },
-                "id": "input",
-                "position": "left",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "left": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 145,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 2
-                },
-                "id": "input-down",
-                "position": "bottom",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "bottom": 1
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 145,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 4,
-                  "y": 1
-                },
-                "id": "output-right",
-                "position": "right",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "right": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 145,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 0
-                },
-                "id": "output-top",
-                "position": "top",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "top": 1
-                }
-              }
-            ],
-            "inputHandles": [
-              {
-                "glbPosition": {
-                  "x": 141,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 0,
-                  "y": 1
-                },
-                "id": "input",
-                "position": "left",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "left": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 145,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 2
-                },
-                "id": "input-down",
-                "position": "bottom",
-                "type": "target",
-                "isConnectable": false,
-                "style": {
-                  "bottom": 1
-                }
-              }
-            ],
-            "outputHandles": [
-              {
-                "glbPosition": {
-                  "x": 145,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 4,
-                  "y": 1
-                },
-                "id": "output-right",
-                "position": "right",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "visibility": "hidden",
-                  "right": 3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 145,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 2,
-                  "y": 0
-                },
-                "id": "output-top",
-                "position": "top",
-                "type": "source",
-                "isConnectable": false,
-                "style": {
-                  "top": 1
-                }
-              }
-            ],
-            "inputConnector": {
-              "glbPosition": {
-                "x": 141,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 0,
-                "y": 1
-              },
-              "id": "input",
-              "position": "left",
-              "type": "target",
-              "isConnectable": false,
-              "style": {
-                "visibility": "hidden",
-                "left": 3
-              }
-            },
-            "outputConnector": {
-              "glbPosition": {
-                "x": 145,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 4,
-                "y": 1
-              },
-              "id": "output-right",
-              "position": "right",
-              "type": "source",
-              "isConnectable": false,
-              "style": {
-                "visibility": "hidden",
-                "right": 3
-              }
-            },
-            "numericId": "7814929",
-            "parallelInputConnector": {
-              "glbPosition": {
-                "x": 145,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 2,
-                "y": 2
-              },
-              "id": "input-down",
-              "position": "bottom",
-              "type": "target",
-              "isConnectable": false,
-              "style": {
-                "bottom": 1
-              }
-            },
-            "parallelOutputConnector": {
-              "glbPosition": {
-                "x": 145,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 2,
-                "y": 0
-              },
-              "id": "output-top",
-              "position": "top",
-              "type": "source",
-              "isConnectable": false,
-              "style": {
-                "top": 1
-              }
-            },
-            "parallelOpenReference": "PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105",
-            "type": "close",
-            "variable": {
-              "name": ""
-            },
-            "executionOrder": 0,
-            "draggable": false,
-            "selectable": false,
-            "deletable": false,
+            "deletable": true,
             "hasDivergence": false
           }
         },
         {
-          "id": "COIL_9505d424-f659-42d4-974f-bb29bdca2bc9",
+          "id": "COIL_e20dd9b1-d032-49d4-ad00-682dbb6349bc",
           "type": "coil",
           "position": {
-            "x": 190,
+            "x": 296,
             "y": 38
           },
           "height": 24,
@@ -898,13 +410,13 @@ END_VAR
             "width": 28,
             "height": 24
           },
-          "draggable": true,
+          "draggable": false,
           "selectable": true,
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 190,
+                  "x": 296,
                   "y": 50
                 },
                 "relPosition": {
@@ -921,7 +433,7 @@ END_VAR
               },
               {
                 "glbPosition": {
-                  "x": 218,
+                  "x": 324,
                   "y": 50
                 },
                 "relPosition": {
@@ -941,7 +453,7 @@ END_VAR
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 190,
+                  "x": 296,
                   "y": 50
                 },
                 "relPosition": {
@@ -960,7 +472,7 @@ END_VAR
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 218,
+                  "x": 324,
                   "y": 50
                 },
                 "relPosition": {
@@ -978,7 +490,7 @@ END_VAR
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 190,
+                "x": 296,
                 "y": 50
               },
               "relPosition": {
@@ -995,7 +507,7 @@ END_VAR
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 218,
+                "x": 324,
                 "y": 50
               },
               "relPosition": {
@@ -1010,18 +522,18 @@ END_VAR
                 "right": -3
               }
             },
-            "numericId": "2435950",
+            "numericId": "5898735",
             "variable": {
-              "name": "Motor_1",
+              "name": "Green_Lamp",
               "class": "local",
               "type": {
                 "definition": "base-type",
                 "value": "bool"
               },
-              "location": "%QX0.1",
+              "location": "%QX0.0",
               "initialValue": null,
               "documentation": "",
-              "debug": true
+              "debug": false
             },
             "executionOrder": 0,
             "draggable": true,
@@ -1030,10 +542,10 @@ END_VAR
           }
         },
         {
-          "id": "right-rail-rung_Ex2_OR_New_e1b3d978-1e27-4057-b30c-06822efed08d",
+          "id": "right-rail-rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf",
           "type": "powerRail",
           "position": {
-            "x": 328,
+            "x": 434,
             "y": 30
           },
           "height": 40,
@@ -1063,7 +575,7 @@ END_VAR
                   "top": 20,
                   "left": -3
                 },
-                "x": 328
+                "x": 434
               }
             ],
             "inputHandles": [
@@ -1105,7 +617,7 @@ END_VAR
                 "left": -3
               }
             },
-            "numericId": "8256137",
+            "numericId": "7730306",
             "variant": "right",
             "variable": {
               "name": ""
@@ -1120,52 +632,31 @@ END_VAR
       ],
       "edges": [
         {
-          "id": "e_left-rail-rung_Ex2_OR_New_e1b3d978-1e27-4057-b30c-06822efed08d_PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105__left-rail_input",
-          "source": "left-rail-rung_Ex2_OR_New_e1b3d978-1e27-4057-b30c-06822efed08d",
+          "id": "e_left-rail-rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf_CONTACT_d2c5714f-0a71-46dc-926f-9b0d9901b333__left-rail_input",
+          "source": "left-rail-rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf",
           "sourceHandle": "left-rail",
-          "target": "PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105",
+          "target": "CONTACT_d2c5714f-0a71-46dc-926f-9b0d9901b333",
           "targetHandle": "input"
         },
         {
-          "id": "e_PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105_CONTACT_c31854c4-a80c-4b30-9454-58aff1d5b168__output-right_input",
-          "source": "PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105",
-          "sourceHandle": "output-right",
-          "target": "CONTACT_c31854c4-a80c-4b30-9454-58aff1d5b168",
-          "targetHandle": "input"
-        },
-        {
-          "id": "e_CONTACT_c31854c4-a80c-4b30-9454-58aff1d5b168_PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992__output_input",
-          "source": "CONTACT_c31854c4-a80c-4b30-9454-58aff1d5b168",
+          "id": "e_CONTACT_d2c5714f-0a71-46dc-926f-9b0d9901b333_CONTACT_66e4ce91-5d2a-4c99-bfde-9a5edc764e84__output_input",
+          "source": "CONTACT_d2c5714f-0a71-46dc-926f-9b0d9901b333",
           "sourceHandle": "output",
-          "target": "PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992",
+          "target": "CONTACT_66e4ce91-5d2a-4c99-bfde-9a5edc764e84",
           "targetHandle": "input"
         },
         {
-          "id": "e_PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105_CONTACT_b45fa117-4ffb-47e0-85b5-3e05fae51047__output-down_input",
-          "source": "PARALLEL_1f6ab5b6-93f7-47c7-bd58-30c9c282d105",
-          "sourceHandle": "output-down",
-          "target": "CONTACT_b45fa117-4ffb-47e0-85b5-3e05fae51047",
-          "targetHandle": "input"
-        },
-        {
-          "id": "e_CONTACT_b45fa117-4ffb-47e0-85b5-3e05fae51047_PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992__output_input-down",
-          "source": "CONTACT_b45fa117-4ffb-47e0-85b5-3e05fae51047",
+          "id": "e_CONTACT_66e4ce91-5d2a-4c99-bfde-9a5edc764e84_COIL_e20dd9b1-d032-49d4-ad00-682dbb6349bc__output_input",
+          "source": "CONTACT_66e4ce91-5d2a-4c99-bfde-9a5edc764e84",
           "sourceHandle": "output",
-          "target": "PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992",
-          "targetHandle": "input-down"
-        },
-        {
-          "id": "e_PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992_COIL_9505d424-f659-42d4-974f-bb29bdca2bc9__output-right_input",
-          "source": "PARALLEL_0f98d776-df1c-4df6-abd7-2dab62736992",
-          "sourceHandle": "output-right",
-          "target": "COIL_9505d424-f659-42d4-974f-bb29bdca2bc9",
+          "target": "COIL_e20dd9b1-d032-49d4-ad00-682dbb6349bc",
           "targetHandle": "input"
         },
         {
-          "id": "e_COIL_9505d424-f659-42d4-974f-bb29bdca2bc9_right-rail-rung_Ex2_OR_New_e1b3d978-1e27-4057-b30c-06822efed08d__output_right-rail",
-          "source": "COIL_9505d424-f659-42d4-974f-bb29bdca2bc9",
+          "id": "e_COIL_e20dd9b1-d032-49d4-ad00-682dbb6349bc_right-rail-rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf__output_right-rail",
+          "source": "COIL_e20dd9b1-d032-49d4-ad00-682dbb6349bc",
           "sourceHandle": "output",
-          "target": "right-rail-rung_Ex2_OR_New_e1b3d978-1e27-4057-b30c-06822efed08d",
+          "target": "right-rail-rung_Main_75fa9a9e-deca-47c4-bafe-c9d8bfe9dbaf",
           "targetHandle": "right-rail"
         }
       ]
