@@ -1357,7 +1357,7 @@ END_VAR
         100
       ],
       "reactFlowViewport": [
-        539,
+        496,
         174
       ],
       "nodes": [
@@ -1766,6 +1766,22 @@ END_VAR
                 "variable": {
                   "name": "50"
                 }
+              },
+              {
+                "handleId": "OUT",
+                "type": "output",
+                "variable": {
+                  "name": "Bin_Full_Light",
+                  "class": "local",
+                  "type": {
+                    "definition": "base-type",
+                    "value": "bool"
+                  },
+                  "location": "%QX0.0",
+                  "initialValue": null,
+                  "documentation": "",
+                  "debug": false
+                }
               }
             ],
             "draggable": true,
@@ -1775,154 +1791,10 @@ END_VAR
           }
         },
         {
-          "id": "COIL_03032d35-1897-4fe3-bdb7-ff9b18eb078e",
-          "type": "coil",
-          "position": {
-            "x": 398,
-            "y": 38
-          },
-          "height": 24,
-          "width": 28,
-          "measured": {
-            "width": 28,
-            "height": 24
-          },
-          "draggable": true,
-          "selectable": true,
-          "data": {
-            "handles": [
-              {
-                "glbPosition": {
-                  "x": 398,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 0,
-                  "y": 12
-                },
-                "id": "input",
-                "position": "left",
-                "isConnectable": false,
-                "type": "target",
-                "style": {
-                  "left": -3
-                }
-              },
-              {
-                "glbPosition": {
-                  "x": 426,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 28,
-                  "y": 12
-                },
-                "id": "output",
-                "position": "right",
-                "isConnectable": false,
-                "type": "source",
-                "style": {
-                  "right": -3
-                }
-              }
-            ],
-            "variant": "default",
-            "inputHandles": [
-              {
-                "glbPosition": {
-                  "x": 398,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 0,
-                  "y": 12
-                },
-                "id": "input",
-                "position": "left",
-                "isConnectable": false,
-                "type": "target",
-                "style": {
-                  "left": -3
-                }
-              }
-            ],
-            "outputHandles": [
-              {
-                "glbPosition": {
-                  "x": 426,
-                  "y": 50
-                },
-                "relPosition": {
-                  "x": 28,
-                  "y": 12
-                },
-                "id": "output",
-                "position": "right",
-                "isConnectable": false,
-                "type": "source",
-                "style": {
-                  "right": -3
-                }
-              }
-            ],
-            "inputConnector": {
-              "glbPosition": {
-                "x": 398,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 0,
-                "y": 12
-              },
-              "id": "input",
-              "position": "left",
-              "isConnectable": false,
-              "type": "target",
-              "style": {
-                "left": -3
-              }
-            },
-            "outputConnector": {
-              "glbPosition": {
-                "x": 426,
-                "y": 50
-              },
-              "relPosition": {
-                "x": 28,
-                "y": 12
-              },
-              "id": "output",
-              "position": "right",
-              "isConnectable": false,
-              "type": "source",
-              "style": {
-                "right": -3
-              }
-            },
-            "numericId": "377798",
-            "variable": {
-              "name": "Bin_Full_Light",
-              "class": "local",
-              "type": {
-                "definition": "base-type",
-                "value": "bool"
-              },
-              "location": "%QX0.0",
-              "initialValue": null,
-              "documentation": "",
-              "debug": false
-            },
-            "executionOrder": 0,
-            "draggable": true,
-            "selectable": true,
-            "deletable": true
-          }
-        },
-        {
           "id": "right-rail-rung_main_779c6f33-cf92-41a5-a94c-7d3dd78f33cc",
           "type": "powerRail",
           "position": {
-            "x": 536,
+            "x": 493,
             "y": 30
           },
           "height": 40,
@@ -1952,7 +1824,7 @@ END_VAR
                   "top": 20,
                   "left": -3
                 },
-                "x": 536
+                "x": 493
               }
             ],
             "inputHandles": [
@@ -2252,7 +2124,16 @@ END_VAR
             },
             "numericId": "6911973",
             "variable": {
-              "name": ""
+              "name": "Bin_Full_Light",
+              "class": "local",
+              "type": {
+                "definition": "base-type",
+                "value": "bool"
+              },
+              "location": "%QX0.0",
+              "initialValue": null,
+              "documentation": "",
+              "debug": false
             },
             "executionOrder": 0,
             "variant": "output",
@@ -2283,16 +2164,9 @@ END_VAR
           "targetHandle": "EN"
         },
         {
-          "id": "e_BLOCK_c2adac52-f0b0-4b97-a7fb-6dbb82042b99_COIL_03032d35-1897-4fe3-bdb7-ff9b18eb078e__ENO_input",
+          "id": "e_BLOCK_c2adac52-f0b0-4b97-a7fb-6dbb82042b99_right-rail-rung_main_779c6f33-cf92-41a5-a94c-7d3dd78f33cc__ENO_right-rail",
           "source": "BLOCK_c2adac52-f0b0-4b97-a7fb-6dbb82042b99",
           "sourceHandle": "ENO",
-          "target": "COIL_03032d35-1897-4fe3-bdb7-ff9b18eb078e",
-          "targetHandle": "input"
-        },
-        {
-          "id": "e_COIL_03032d35-1897-4fe3-bdb7-ff9b18eb078e_right-rail-rung_main_779c6f33-cf92-41a5-a94c-7d3dd78f33cc__output_right-rail",
-          "source": "COIL_03032d35-1897-4fe3-bdb7-ff9b18eb078e",
-          "sourceHandle": "output",
           "target": "right-rail-rung_main_779c6f33-cf92-41a5-a94c-7d3dd78f33cc",
           "targetHandle": "right-rail"
         },
